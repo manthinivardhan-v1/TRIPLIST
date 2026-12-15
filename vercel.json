@@ -1,0 +1,15 @@
+{
+  "framework": "vite",
+  "buildCommand": "vite build",
+  "outputDirectory": "dist",
+  "headers": [
+    { "source": "/map/tiles/(.*)", "headers": [
+      { "key": "Content-Type", "value": "application/x-protobuf" },
+      { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" } ] },
+    { "source": "/map/fonts/(.*)", "headers": [
+      { "key": "Content-Type", "value": "application/x-protobuf" },
+      { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" } ] },
+    { "source": "/sw.js", "headers": [ { "key": "Cache-Control", "value": "no-cache" } ] }
+  ],
+  "rewrites": [ { "source": "/((?!map/|assets/|.*\\.).*)", "destination": "/index.html" } ]
+}

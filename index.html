@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Meghalaya travel diary</title>
+<meta name="description" content="Our 7-night Meghalaya trip: day-by-day checklist, offline map, packing list, rules, reminders, money and diary.">
+<meta name="theme-color" content="#0d4334">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div id="boot" class="boot"><div class="bootmark"><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><path d="M4 50 L22 24 L32 36 L42 20 L60 50Z" fill="#0fb9a6"/><circle cx="46" cy="14" r="6" fill="#ffc94d"/></svg><p>Opening the diary…</p></div></div>
+
+<div id="app" hidden>
+  <nav class="nav" aria-label="Sections">
+    <a href="#days" data-v="days"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/><path d="M17 16l2 2 3-4"/></svg><span>Days</span></a>
+    <a href="#map" data-v="map"><svg viewBox="0 0 24 24"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg><span>Map</span></a>
+    <a href="#check" data-v="check"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8l1.5 1.5L13 7M9 14h6"/></svg><span>Checklist</span></a>
+    <a href="#remind" data-v="remind"><svg viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0112 0v5l2 2H4z"/><path d="M10 20a2 2 0 004 0"/></svg><span>Reminders</span></a>
+    <a href="#money" data-v="money"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg><span>Money</span></a>
+    <a href="#guide" data-v="guide"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2z"/><path d="M4 19V5M9 8h6"/></svg><span>Rules</span></a>
+  </nav>
+  <div id="status" class="status" role="status"></div>
+  <main id="view"></main>
+</div>
+
+<dialog id="dlg"></dialog>
+<div id="toast" role="status"><span id="toastMsg"></span><button id="toastBtn" type="button">Undo</button></div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
